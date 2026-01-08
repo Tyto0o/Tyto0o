@@ -33,6 +33,26 @@ while **intensively mastering Node.js** to complete my full-stack toolkit.
 
 ---
 
+### 🎓 Education
+
+**Master of Science in Engineering** @ **Cracow University of Technology**  
+*October 2025 - Present*
+
+**Bachelor of Science in Engineering** @ **Cracow University of Technology**  
+*October 2021 - February 2025*
+
+### Academic & Scientific Projects
+
+* **Robotic Arm Controller** *(2024 - 2025)*:
+    * Web application for precise hardware control with 3D model integration made in 3DEXPERIENCE.
+    * **Tech Stack:** C (Embedded), React, STM32F103 (Cortex-M3), ESP8266, 4x Servo, 3D Modeling (printing).
+
+* **Rebuild a Fish Robot** *(2022 - 2024)*:
+    * Students scientific association project involving PCB design and software migration.
+    * **Tech Stack:** C (Embedded), STM32L476 (Cortex-M4), PCB Design, 3D Modeling (printing).
+       
+---
+
 ### 💼 Professional Experience
 
 **Full Stack Developer** @ **needCode** *(May 2024 - January 2026)*
@@ -50,18 +70,6 @@ while **intensively mastering Node.js** to complete my full-stack toolkit.
     * Created a comprehensive real-time monitoring system for laboratory environments with integrated IoT sensors.
     * Designed live dashboards, configurable alerts, and automated reporting systems.
     * **Tech Stack:** Python (FastAPI), React 18, Google Materials, InfluxDB, MongoDB, MQTT, WebSocket, Docker, Nginx.
-
----
-
-### 🎓 Academic & Scientific Projects
-
-* **Robotic Arm Controller** *(2024 - 2025)*:
-    * Web application for precise hardware control with 3D model integration made in 3DEXPERIENCE.
-    * **Tech Stack:** React, STM32F103 (Cortex-M3), ESP8266, 4x Servo, 3D Printing.
-
-* **Rebuild a Fish Robot** *(2022 - 2024)*:
-    * Students scientific association project involving PCB design and software migration.
-    * **Tech Stack:** C (Embedded), STM32L476 (Cortex-M4), PCB Design, 3D Modeling (printing).
 
 ---
 
