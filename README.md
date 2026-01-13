@@ -9,28 +9,39 @@ while **intensively mastering Node.js** to complete my full-stack toolkit.
 
 ### 🛠 Tech Stack
 
-**Frontend**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
-
-**Backend**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-**Databases**
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Embedded**
-![C Embedded](https://img.shields.io/badge/C_Embedded-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-
+<table>
+    <tr>
+        <td style="font-weight:  bold; padding-right: 10px; vertical-align: center; border: none;">Languages:</td>
+        <td><img height="40" src="https://skillicons.dev/icons?i=js,ts,py,php,c"/></td>
+    </tr>
+    <tr>
+        <td style="font-weight:  bold; padding-right: 10px; vertical-align: center; border: none;">Frontend:</td>
+        <td><img height="40" src="https://skillicons.dev/icons?i=react,threejs,materialui"/></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border:  none;">Backend:</td>
+        <td><img height="40" src="https://skillicons.dev/icons?i=fastapi,nodejs,express"/></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">Databases:</td>
+        <td>
+            <img height="40" src="https://skillicons.dev/icons?i=mongodb,mysql"/>
+            <img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/influxdb/influxdb-original.svg"/>
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">Version Control: </td>
+        <td><img height="40" src="https://skillicons.dev/icons?i=git,github"/></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">IDEs: </td>
+        <td><img height="40" src="https://skillicons.dev/icons?i=vscode,webstorm,phpstorm,clion"/></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">Other tools: </td>
+        <td><img height="40" src="https://skillicons.dev/icons?i=docker,nginx"/></td>
+    </tr>
+</table>
 ---
 
 ### 🎓 Education
@@ -42,6 +53,11 @@ while **intensively mastering Node.js** to complete my full-stack toolkit.
 *October 2021 - February 2025*
 
 ### Academic & Scientific Projects
+
+* **Ariadna3D** *(since January 2026)*:
+    * Master's thesis project focused on a web-based system for pathfinding and 3D visualization of autonomous robots in warehouse environments.
+    * Features a custom implementation of the A* algorithm for collision-free navigation and a real-time 3D warehouse editor
+    * **Tech Stack:** React 19, React Redux, Three.js, Node.js, Express, MongoDB, Nginx, Docker, Docker Compose.
 
 * **Robotic Arm Controller** *(2024 - 2025)*:
     * Web application for precise hardware control with 3D model integration made in 3DEXPERIENCE.
