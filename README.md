@@ -30,6 +30,10 @@ while **intensively mastering Node.js** to complete my full-stack toolkit.
         </td>
     </tr>
     <tr>
+        <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">Cloud:</td>
+        <td><img height="40" src="https://skillicons.dev/icons?i=aws"/></td>
+    </tr>
+    <tr>
         <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">Version Control: </td>
         <td><img height="40" src="https://skillicons.dev/icons?i=git,github"/></td>
     </tr>
