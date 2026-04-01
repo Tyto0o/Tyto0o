@@ -51,7 +51,7 @@ while **intensively mastering Node.js** to complete my full-stack toolkit.
 ### 🎓 Education
 
 **Master of Science in Engineering** @ **Cracow University of Technology**  
-*October 2025 - Present*
+*October 2025 - June 2026 (Expected)*
 
 **Bachelor of Science in Engineering** @ **Cracow University of Technology**  
 *October 2021 - February 2025*
@@ -95,6 +95,7 @@ while **intensively mastering Node.js** to complete my full-stack toolkit.
 
 ### 📫 Connect with me:
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tytkobartek4@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bartek-tytko/)
 
 ---
 *“Code is like humor. When you have to explain it, it’s bad.”*
